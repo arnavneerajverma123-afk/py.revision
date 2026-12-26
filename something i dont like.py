@@ -1,0 +1,20 @@
+bas1={"apple","banana","mango","apple","grape"}
+bas2={"mango","kiwi","banana","kiwi"}
+print("Basket 1:",bas1)
+print("Basket 2:",bas2)
+bas1.add("orange")
+print("Basket 1 after adding orange:",bas1)
+com_fruits=bas1.intersection(bas2)
+print("Fruit in both baskets",com_fruits)
+import array as arr
+fruit_count=arr.array('i',[3,5,2,4,])
+print("Fruit counts after adding items:",fruit_count)
+count_of_4=fruit_count.count(4)
+print("no. of times 4 appears",count_of_4)
+fruit_count.reverse()
+print("Reversed fruit counts array:",fruit_count)
+print("Basket 1:",bas1)
+print("Basket 2:",bas2)
+print("Shared fruits:",com_fruits)
+print("fruits counts",fruit_count)
+print("=========================================================")
